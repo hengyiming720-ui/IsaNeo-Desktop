@@ -1,0 +1,89 @@
+{
+  "revision": 1,
+  "products": {
+    "4f01087c9e": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNrRwlOEPNkTpfVaChvoGMxWgSPuimQkDZdjLnt",
+        "bytes": 9856689,
+        "sha256": "adcf5b4d2e8d43b62ffcc43769bb66597699f3215952fa9d8aa1994d074c9a15",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "6194f2959b": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNrYJEK34AJAvp23NlWKZVd8oCyjI09eEnw1BDr",
+        "bytes": 14304317,
+        "sha256": "dd495b0f4eb5c72e46a736b8020ff299dce106e02654512aec72b71b9d0ca393",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "6fcb4681e6": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNrrULVI6tSPxbD9goHMlWI8zqOZ1KCyXu3shdE",
+        "bytes": 16198215,
+        "sha256": "a4217c44fea5ac1614aff405e850dd4296223fcfd713306c4105e3e31c60172d",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "d86b73b2ac": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNrvWsUih90oqPRiKkhJHm4wQCuF5y8Mt79NXVc",
+        "bytes": 11034358,
+        "sha256": "e05c3d804e5d21af4fcc9519961136963dc71565e4d8342ba49fc771dd85fae3",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "d94243062c": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNr6SJrky2WZReVt87pglrKzU59sfnBy1kaQwSY",
+        "bytes": 13360384,
+        "sha256": "1ffa324915b837e93166768ef7256c01c074b980bba5ccdb1f0687b6adffdd6a",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "efcae124f1": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNr3DhJhFU0cMyVINqfUd3kZoDsFQ4RjLTxl6gi",
+        "bytes": 11894062,
+        "sha256": "d7a90a481cd862e6a3b73d0995c40a59d4dab3aed2a0d693033761a328f80242",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ],
+    "f0d61912b9": [
+      {
+        "url": "https://d0dyuqvb3z.ufs.sh/f/s0ZheGWvQJNrp282ITggaMiSvRrNKxHubTCOPohYL7d3Qm1Z",
+        "bytes": 11238932,
+        "sha256": "140318ee9349272091dc07391be23c6eaca404895c8711eecde562d0ec7de77e",
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "duration": 15,
+        "version": 1
+      }
+    ]
+  }
+}
